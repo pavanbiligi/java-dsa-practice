@@ -22,3 +22,30 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# IntelliJ IDEA configuration
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build output directories
+out/
+target/
+build/
+
+# Gradle cache
+.gradle/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# AI agent local settings
+.claude/settings.local.json
